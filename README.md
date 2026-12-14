@@ -4,7 +4,7 @@ I am a **Computer Science** student in the **Honors Program** at the **Universit
 
 
 #### Connect with me
-- **Work:** [taybui.work@gmail.com](mailto:taybui.work@gmail.com)
+- **Work:** [huynhtaybui@gmail.com](mailto:huynhtaybui@gmail.com)
 - **Academic:** [24521589@gm.uit.edu.vn](mailto:24521589@gm.uit.edu.vn)
 - **LinkedIn:** [Tay Bui](https://linkedin.com/in/tay-bui-23a761400)
 - **Facebook:** [Bui Huynh Tay](https://facebook.com/tapu25z)
